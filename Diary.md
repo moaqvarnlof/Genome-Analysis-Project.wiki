@@ -8,7 +8,7 @@ Created a local GitHub respiratory on Uppmax and created and structured folders.
 
 Created a soft link in my home directory to the raw data to use in this project. 
 
-Downloaded the SraRunTable.txt files which contains information about the whole datasets.
+Downloaded the SraRunTable.txt files which contains information about the whole datasets (saved on my own computer).
 
 Wrote the script canu_job.sh.
 
