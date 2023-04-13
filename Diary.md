@@ -12,4 +12,15 @@ Downloaded the SraRunTable.txt files which contains information about the whole 
 
 Wrote the script canu_job.sh.
 
-Submitted batch job (sbatch canu_job.sh -M snowy) _Submitted batch job 7652920 on cluster snowy_
+Submitted batch job (sbatch canu_job.sh -M snowy).
+
+**13/4**
+
+Looked at the results from Canu.
+
+Wrote the script quast_job.sh.
+
+Submitted batch job (sbatch quast_job.sh -M snowy).
+
+Restructured my folders because I realised I wanted them structured in a different way. So the paths used in quast_job.sh and canu_job.sh are not correct anymore. 
+
