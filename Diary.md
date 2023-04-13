@@ -24,3 +24,6 @@ Submitted batch job (sbatch quast_job.sh -M snowy).
 
 Restructured my folders because I realised I wanted them structured in a different way. So the paths used in quast_job.sh and canu_job.sh are not correct anymore. 
 
+Wrote the script prokka_job.sh.
+
+Submitted batch job (sbatch prokka_job.sh -M snowy).
