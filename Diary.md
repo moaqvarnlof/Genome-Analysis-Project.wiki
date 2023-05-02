@@ -38,11 +38,9 @@ Submitted batch job (sbatch blast_job.sh -M snowy).
 
 **23/4**
 
-Wrote script ACT_job.sh.
+Wrote and ran script MUM_job.sh.
 
-Wrote script EGG_job.sh 
-
-Wrote script MUM_job.sh.
+Wrote script ACT_job.sh. I was not able to run the script from home so will run it next lab at BMC. 
 
 **2/5** 
 
