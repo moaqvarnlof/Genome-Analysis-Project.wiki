@@ -35,3 +35,11 @@ Looked at the results from PROKKA.
 Wrote the script blast_job.sh.
 
 Submitted batch job (sbatch blast_job.sh -M snowy).
+
+**26/4**
+
+MUMerplot 
+
+**2/5** 
+
+ACT 
