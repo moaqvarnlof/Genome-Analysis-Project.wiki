@@ -36,10 +36,14 @@ Wrote the script blast_job.sh.
 
 Submitted batch job (sbatch blast_job.sh -M snowy).
 
-**26/4**
+**23/4**
 
-MUMerplot 
+Wrote script ACT_job.sh.
+
+Wrote script EGG_job.sh 
+
+Wrote script MUM_job.sh.
 
 **2/5** 
 
-ACT 
+Ran ACT on the computers at BMC. 
