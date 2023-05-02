@@ -45,3 +45,5 @@ Wrote script ACT_job.sh. I was not able to run the script from home so will run 
 **2/5** 
 
 Ran ACT on the computers at BMC. 
+
+Wrote trim_job.sh.
