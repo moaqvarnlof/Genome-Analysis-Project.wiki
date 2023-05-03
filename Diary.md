@@ -47,3 +47,11 @@ Wrote script ACT_job.sh. I was not able to run the script from home so will run 
 Ran ACT on the computers at BMC. 
 
 Wrote trim_job.sh.
+
+**3/5**
+
+Ran trim_job.sh.
+
+Wrote BWA.sh.
+
+Wrote fastQC.sh.
