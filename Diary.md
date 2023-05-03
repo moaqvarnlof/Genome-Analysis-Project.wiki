@@ -52,6 +52,6 @@ Wrote trim_job.sh.
 
 Ran trim_job.sh.
 
-Wrote BWA.sh.
+Wrote and ran BWA.sh.
 
-Wrote fastQC.sh.
+Wrote fastQC.sh and fastQC_before_trim.sh and ran them.
