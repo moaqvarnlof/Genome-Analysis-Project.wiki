@@ -1,3 +1,9 @@
+## Introduction
+The aim of this project was to investigate _Leptospirillum ferriphilum DSM 14647T_ and how it is able to survive in acidic and metal-rich environments. Through different analyses, the entire genome of the certain strain of _Leptospirillum ferriphilum_ was obtained, and the proteins expressed when the bacteria are exposed to different environments investigated. The paper _Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral- Oxidizing Model Species Leptospirillum ferriphilumT_ served as a template for this project, and the obtained results were analysed per se, and also compared to the results in the paper. 
+
+Before starting the analyses, the data needed to perform the analyses was retrieved from the project folder on UPPMAX (the same data as was used in the paper). This included _DNA raw data(PacBio)_ and _RNA raw data(Illumina)_. From the same place, _RNA trimmed reads_ and a _reference genome_ were also retrieved. 
+
+
 ## Genome assembly and annotation
 ### DNA assembly
 The software used for DNA assembly was _Canu_. 
@@ -6,13 +12,11 @@ Input: PacBio raw DNA reads
 
 Output: Raw DNA alignment 
 
+
 ### Assembly evaluation
 To evaluate the assembly, _Quast_ and _MUMerplot_ was used. 
 
-Input for both softwares was the raw DNA alignment (the output from _Canu_) and the outputs were a quality report (Quast) and a DNA dot plot (MUMerplot).
-
-[result_quast](https://github.com/moaqvarnlof/Genome-Analysis-Project/files/11461484/report.txt)
-
+Input for both softwares was the raw DNA alignment (the output from _Canu_) and the outputs were a quality report ([result_quast](https://github.com/moaqvarnlof/Genome-Analysis-Project/files/11461484/report.txt)) and a DNA dot plot:
 ![mummer_output](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/6602cb2c-e7a5-4e27-a527-81c528ee3376)
 
 ### Annotation
@@ -49,6 +53,8 @@ Output: Trimmed RNA reads
 To evaluate the quality of the RNA reads, _FastQC_ was used both on the Illumina raw RNA reads and on the trimmed RNA reads. 
 This produced plots of quality statistics. 
 
+
+
 ### Aligner
 The software _BWA_ was then used to align the trimmed RNA reads to the DNA alignment.
 
@@ -78,3 +84,8 @@ Output: Read counts
 _Deseq2_ input: Read counts from _Htseq_ 
 
 Output: Differential expression
+
+
+
+## Conclusions
+**comparison to the original paper??**
