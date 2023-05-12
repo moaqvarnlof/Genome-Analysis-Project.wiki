@@ -10,7 +10,8 @@ Output: Raw DNA alignment
 To evaluate the assembly, _Quast_ and _MUMerplot_ was used. 
 
 Input for both softwares was the raw DNA alignment (the output from _Canu_) and the outputs were a quality report (Quast) and a DNA dot plot (MUMerplot).
-https://github.com/moaqvarnlof/Genome-Analysis-Project/blob/45d5cf5c2699a395b1ab63205d92ea31ef1433aa/analyses/02_assembly_evaluation/mummer_output.png
+[report.txt](https://github.com/moaqvarnlof/Genome-Analysis-Project/files/11461484/report.txt)
+![mummer_output](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/6602cb2c-e7a5-4e27-a527-81c528ee3376)
 
 ### Annotation
 _Prokka_ was used to annotate the genome.
