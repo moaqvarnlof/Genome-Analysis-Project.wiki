@@ -55,3 +55,11 @@ Ran trim_job.sh.
 Wrote and ran BWA.sh.
 
 Wrote fastQC.sh and fastQC_before_trim.sh and ran them.
+
+**11/5**
+
+Realised my script for the BWA job was incorrect so I rewrote and ran it.
+
+**12/5**
+
+Wrote Htseq_job.sh and ran it.
