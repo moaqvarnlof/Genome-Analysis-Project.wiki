@@ -36,19 +36,13 @@ Output: Annotated genome
 
 The results from _Prokka_:
 
-**contigs:** 2
-
-**bases:** 2617214
-
-**CDS:** 2633
-
-**CRISPR:** 1
-
-**rRNA:** 6
-
-**tRNA:** 48
-
-**tmRNA:** 1
+**contigs**: 2
+**bases**: 2617214
+**CDS**: 2633
+**CRISPR**: 1
+**rRNA**: 6
+**tRNA**: 48
+**tmRNA**: 1
 
 ## Comparative genomics
 ### Homology search
