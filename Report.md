@@ -6,9 +6,9 @@ Before starting the analyses, the data needed to perform the analyses was retrie
 
 ## Genome assembly and annotation
 ### DNA assembly
-The software used for DNA assembly was _Canu_. 
+The software used for DNA assembly was _Canu_, since it is a de novo WGS (whole-genome shotgun) assembler designed for sequencing long-reads.
 
-Input: PacBio raw DNA reads
+Input: PacBio raw DNA reads (_Leptospirillum ferriphilum_)
 
 Output: Raw DNA alignment 
 
@@ -19,12 +19,30 @@ To evaluate the assembly, _Quast_ and _MUMerplot_ was used.
 Input for both softwares was the raw DNA alignment (the output from _Canu_) and the outputs were a quality report ([result_quast](https://github.com/moaqvarnlof/Genome-Analysis-Project/files/11461484/report.txt)) and a DNA dot plot:
 ![mummer_output](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/6602cb2c-e7a5-4e27-a527-81c528ee3376)
 
+From the quality report, the most important results were:
+
+**Number of contigs**: 2                          
+**Largest contig**: 2566160                    
+**Total length**: 2617214                    
+**GC (%)**: 54.10                      
+**N50**: 2566160   
+
 ### Annotation
 _Prokka_ was used to annotate the genome.
 
 Input: Raw DNA alignment from _Canu_
 
 Output: Annotated genome
+
+The results from _Prokka_:
+
+**contigs:** 2
+**bases:** 2617214
+**CDS:** 2633
+**CRISPR:** 1
+**rRNA:** 6
+**tRNA:** 48
+**tmRNA:** 1
 
 ## Comparative genomics
 ### Homology search
