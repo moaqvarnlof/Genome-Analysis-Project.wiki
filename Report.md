@@ -29,9 +29,9 @@ The two contigs found are seen in the table below, the first one being longer an
  
 
 ### Assembly evaluation
-To evaluate the assembly, _Quast_(computes various metrics from genome assemblies) and _MUMerplot_() was used. 
+To evaluate the assembly, _Quast_ and _MUMerplot_() was used. 
 
-The _Quast_ input was the raw DNA alignment (the output from _Canu_), and the output a quality report. The first time _Quast_ was run, the command used was `quast.py -o $output_directory $file`. Then, _Quast_ was run with a reference genome as an additional input: `quast.py $file -R $reference -o $output`. 
+_Quast_ computes various metrics from genome assemblies, so the input was the raw DNA alignment (the output from _Canu_), and the output a quality report. The first time _Quast_ was run, the command used was `quast.py -o $output_directory $file`. Then, _Quast_ was run with a reference genome as an additional input: `quast.py $file -R $reference -o $output`. 
 
 Here are some results from the quality reports: 
 
@@ -49,13 +49,23 @@ Here are some results from the quality reports:
 |Total aligned length| 2566160  |
 | NA50               |  1571067 |
 
-The whole quality reports are found here: ([result_quast1](https://github.com/moaqvarnlof/Genome-Analysis-Project/files/11461484/report.txt)) & [report2](https://github.com/moaqvarnlof/Genome-Analysis-Project/blob/588246e8666e538962d8b28113dce44ff84147f7/analyses/02_assembly_evaluation/report2.txt).
+The whole quality reports are found here: ([result_quast1](https://github.com/moaqvarnlof/Genome-Analysis-Project/blob/588246e8666e538962d8b28113dce44ff84147f7/analyses/02_assembly_evaluation/report.txt)) & [result_quast2](https://github.com/moaqvarnlof/Genome-Analysis-Project/blob/588246e8666e538962d8b28113dce44ff84147f7/analyses/02_assembly_evaluation/report2.txt).
 
-_MUMerplot_ 
- a DNA dot plot:
+***
+
+_MUMerplot_ takes the input from _mummer_ and creates a DNA dot plot. The commands used for this were:
+
+`mummer -mum -b -c $reference $assembled_genome > $output_path/mummer_output.mums`
+
+`mummerplot -Q $assembled_genome -R $reference $output_path/mummer_output.mums -p mummer_output --png`
+
+`gnuplot mummer_output.gp`
+
+The resulting plot is seen below.
+
 ![mummer_output](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/6602cb2c-e7a5-4e27-a527-81c528ee3376)
 
-
+The blue lines in the plot represents parts that are the same in the alignment from Canu and the reference genome. 
 
 ### Annotation
 _Prokka_ was used to annotate the genome.
