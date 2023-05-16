@@ -1,1 +1,1 @@
-Welcome to my Genome-Analysis-Project wiki! Here you can find my Project Plan and Report, with the methods and analyses used with results and conclusions. Enjoy! 
+Welcome to my Genome-Analysis-Project wiki! Here you can find my project plan, diary and report. The report contains what methods and analyses that were performed during the project, and also results and conclusions. Enjoy! 
