@@ -1,17 +1,28 @@
 ## Introduction
-The aim of this project was to investigate _Leptospirillum ferriphilum DSM 14647T_ and how it is able to survive in acidic and metal-rich environments. Through different analyses, the entire genome of the certain strain of _Leptospirillum ferriphilum_ was obtained, and the proteins expressed when the bacteria are exposed to different environments investigated. The paper _Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral- Oxidizing Model Species Leptospirillum ferriphilumT_ served as a template for this project, and the obtained results were analysed per se, and also compared to the results in the paper. 
+The aim of this project was to investigate _Leptospirillum ferriphilum DSM 14647T_ and how it is able to survive in acidic and metal-rich environments. Through different analyses, the entire genome of the certain strain of _Leptospirillum ferriphilum_ was obtained, and the proteins expressed when exposed to different environments were investigated. The paper _Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral- Oxidizing Model Species Leptospirillum ferriphilumT_ served as a template during this project. The obtained results were analysed per se, but also compared to the results in the paper. 
 
-Before starting the analyses, the data needed to perform the analyses was retrieved from the project folder on UPPMAX (the same data as was used in the paper). This included _DNA raw data(PacBio)_ and _RNA raw data(Illumina)_. From the same place, _RNA trimmed reads_ and a _reference genome_ were also retrieved. 
-
+Before starting the analyses, the data needed to perform the analyses was retrieved from the project folder on UPPMAX (the same data that was used in the paper). This included _DNA raw data(PacBio)_ and _RNA raw data(Illumina)_. From the same folder, _RNA trimmed reads_ and a _reference genome_ were also retrieved. 
 
 ## Genome assembly and annotation
 ### DNA assembly
-The software used for DNA assembly was _Canu_, since it is a de novo WGS (whole-genome shotgun) assembler designed for sequencing long-reads.
+The software used for DNA assembly was _Canu_, since it is a de novo WGS (whole-genome shotgun) assembler specialised in assembling PacBio and Oxford Nanopore sequences. During the assembly, _Canu_ first corrects the input reads so the accuracy of the bases is improved. Then the the reads are trimmed to get sequences of as high quality as possible, and lastly, the reads are ordered into contigs and consensus sequences and graphs of alternate paths are generated. 
 
-Input: PacBio raw DNA reads (_Leptospirillum ferriphilum_)
+The following command was used to run _Canu_:
 
-Output: Raw DNA alignment 
+Input: PacBio raw DNA reads (from _Leptospirillum ferriphilum_). Output: Raw DNA alignment. useGrid and maxThreads are run time parameters.
 
+`canu -p ASSEMBLY_PREFIX -d OUTPUT_PATH genomeSize=2.4m useGrid=false maxThreads=4 -pacbio PATH_TO_INPUT_RAW_READS`
+
+(Here I made a mistake that I did not realise until I was finished with the project. According to the paper, the genome size is 2,6m but I set it to 2.4m in the command for some reason..)
+
+The two contigs found are seen in the table below, the first one being longer and with a higher coverage than the second one.
+
+| tigLen        | coverage      |
+| ------------- | ------------- |
+| 2566160       | 21.54         |
+| 51054         | 9.61          |
+
+ 
 
 ### Assembly evaluation
 To evaluate the assembly, _Quast_ and _MUMerplot_ was used. 
