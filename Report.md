@@ -49,7 +49,7 @@ Here are some results from the quality reports:
 |Total aligned length| 2566160  |
 | NA50               |  1571067 |
 
-The whole quality reports are found here: ([result_quast1](https://github.com/moaqvarnlof/Genome-Analysis-Project/files/11461484/report.txt)) & .
+The whole quality reports are found here: ([result_quast1](https://github.com/moaqvarnlof/Genome-Analysis-Project/files/11461484/report.txt)) & [report2](https://github.com/moaqvarnlof/Genome-Analysis-Project/blob/588246e8666e538962d8b28113dce44ff84147f7/analyses/02_assembly_evaluation/report2.txt).
 
 _MUMerplot_ 
  a DNA dot plot:
