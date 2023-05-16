@@ -9,11 +9,15 @@ The software used for DNA assembly was _Canu_, since it is a de novo WGS (whole-
 
 The following command was used to run _Canu_:
 
-Input: PacBio raw DNA reads (from _Leptospirillum ferriphilum_). Output: Raw DNA alignment. useGrid and maxThreads are run time parameters.
-
 `canu -p ASSEMBLY_PREFIX -d OUTPUT_PATH genomeSize=2.4m useGrid=false maxThreads=4 -pacbio PATH_TO_INPUT_RAW_READS`
 
-(Here I made a mistake that I did not realise until I was finished with the project. According to the paper, the genome size is 2,6m but I set it to 2.4m in the command for some reason..)
+Input: PacBio raw DNA reads (from _Leptospirillum ferriphilum_). 
+
+Output: Raw DNA alignment. 
+
+useGrid and maxThreads are run time parameters.
+
+(Here I made a mistake that I did not realise until I was finished with the project. According to the paper, the genome size is 2.6m but I set it to 2.4m in the command for some reason..)
 
 The two contigs found are seen in the table below, the first one being longer and with a higher coverage than the second one.
 
@@ -25,18 +29,33 @@ The two contigs found are seen in the table below, the first one being longer an
  
 
 ### Assembly evaluation
-To evaluate the assembly, _Quast_ and _MUMerplot_ was used. 
+To evaluate the assembly, _Quast_(computes various metrics from genome assemblies) and _MUMerplot_() was used. 
 
-Input for both softwares was the raw DNA alignment (the output from _Canu_) and the outputs were a quality report ([result_quast](https://github.com/moaqvarnlof/Genome-Analysis-Project/files/11461484/report.txt)) and a DNA dot plot:
+The _Quast_ input was the raw DNA alignment (the output from _Canu_), and the output a quality report. The first time _Quast_ was run, the command used was `quast.py -o $output_directory $file`. Then, _Quast_ was run with a reference genome as an additional input: `quast.py $file -R $reference -o $output`. 
+
+Here are some results from the quality reports: 
+
+| from report.txt    |          |   
+|--------------------|----------|
+| Number of contigs  | 2        |
+| Largest contig     | 2566160  |
+| Total length       | 2617214  |
+| Reference length   | 2610531  |
+| GC (%)             | 54.10    |
+| Reference GC (%)   | 54.14    |
+| N50                | 2566160  |
+| Genome fraction (%)| 97.567   |
+| Largest alignment  | 1571067  |
+|Total aligned length| 2566160  |
+| NA50               |  1571067 |
+
+The whole quality reports are found here: ([result_quast1](https://github.com/moaqvarnlof/Genome-Analysis-Project/files/11461484/report.txt)) & .
+
+_MUMerplot_ 
+ a DNA dot plot:
 ![mummer_output](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/6602cb2c-e7a5-4e27-a527-81c528ee3376)
 
-From the quality report, the most important results were:
 
-**Number of contigs**: 2                          
-**Largest contig**: 2566160                    
-**Total length**: 2617214                    
-**GC (%)**: 54.10                      
-**N50**: 2566160   
 
 ### Annotation
 _Prokka_ was used to annotate the genome.
