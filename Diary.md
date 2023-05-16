@@ -58,8 +58,17 @@ Wrote fastQC.sh and fastQC_before_trim.sh and ran them.
 
 **11/5**
 
-Realised my script for the BWA job was incorrect so I rewrote and ran it.
+Realised my script for the BWA job was incorrect so I tried to rewrite it and run it again.
 
-**12/5**
+**12/5-15/5**
 
-Wrote Htseq_job.sh and ran it.
+Tried different versions of my BWA job script, since it did not work properly. Finally got it to run on 15/5. Also started writing the report during these days. 
+
+Removed fasta-part from PROKKA.gff, and started trying to run Htseq.
+
+**16/5**
+Ran Htseq and DeSeq2.
+Wrote report.
+
+**17/5**
+Finished the report and made the presentation.
