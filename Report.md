@@ -179,17 +179,18 @@ _ERR2036629 after trimming_
 
 
 ## Aligner
-The software _BWA_ was then used to align the trimmed RNA reads to the DNA alignment.
+The software _BWA_ was then used to align the trimmed RNA reads to the assembled genome. 
 
 Inputs: 
 
-Trimmed RNA reads from _Trimmomatic_
-
-Raw DNA alignment from _Canu_
+Trimmed RNA reads from _Trimmomatic_ and Raw DNA alignment from _Canu_
 
 Output:
 
 RNA reads aligned to genome (BAM)
+
+Command: 
+`bwa mem -t 4 indexed $trimmed${file}_P1.trim.fastq.gz $trimmed${file}_P2.trim.fastq.gz | samtools view -S -b | samtools sort -o $output${file}.sorted.bam`
 
 
 ## Differential Expression
@@ -197,13 +198,16 @@ Lastly, the softwares _Htseq_ and _Deseq2_ were used.
 
 _Htseq_ inputs:
 
-Reads aligned to genome (BAM) from _BWA_
-
-
-Genome annotation from _Prokka_ 
+Reads aligned to genome (BAM) from _BWA_ and Genome annotation from _Prokka_ 
 
 Output: Read counts
 
 _Deseq2_ input: Read counts from _Htseq_ 
 
 Output: Differential expression
+
+ADD:
+
+plotMA and a PCA plot
+Make a heatmap of 20 genes belonging to the functional categories that are discussed in the paper (you need to know the functional categories to which the genes belong and, if possible, the name of the gene).
+Tell me how many genes are upregulated and downregulated (in the bioleaching compared to the continuous).
