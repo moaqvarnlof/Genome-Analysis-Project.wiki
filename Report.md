@@ -179,7 +179,7 @@ _ERR2036629 after trimming_
 
 
 ## Aligner
-The software _BWA_ was then used to align the trimmed RNA reads to the assembled genome. 
+The software _BWA_ was then used to align or map the trimmed RNA reads to the assembled genome. 
 
 Inputs: 
 
@@ -194,15 +194,27 @@ Command:
 
 
 ## Differential Expression
-Lastly, the softwares _Htseq_ and _Deseq2_ were used.
+Lastly, the softwares _Htseq_ and _Deseq2_ were used to analyse the reads that were mapped to each feature of the genome by _BWA_. The mapped reads to each feature were counted with _Htseq_. Before running this analysis, the output file from _Prokka_ (.gff) was edited and the whole FASTA sequence was removed from the file.  
 
 _Htseq_ inputs: Reads aligned to genome (BAM) from _BWA_ and Genome annotation from _Prokka_ 
 
 Output: Read counts
 
+Command: `htseq-count -f bam -r pos -s reverse -t CDS -i ID $path_bwa_outputs/${bwa_output_file}.sorted.bam $annotated_genome > ${bwa_output_file}.txt`
+
+All softwares in this project except from _DeSeq2_ were run by creating a job script in the linux environment on UPPMAX, and then executing the script by scheduling the job on SLURM using the command `sbatch job.sh -M snowy`.
+
+When the RNA reads mapped to each genome feature were counted with _Htseq_, the differential expression analysis was performed with _DeSeq2_. The output from Htseq was downloaded to a local computer and then the job script for DeSeq2 was executed in RStudio locally, since DESeq2 is a R package. 
+
 _Deseq2_ input: Read counts from _Htseq_ 
 
 Output: Differential expression
+
+All raw RNA reads were not taken from the same culture of Leptospirillum ferriphillum, but from two separated ones. One culture was grown continuously and one was grown on minerals. The differential expression analysis made it possible to compare the two cultures.  
+
+
+
+
 
 ADD:
 
