@@ -193,7 +193,7 @@ Command:
 `bwa mem -t 4 indexed $trimmed${file}_P1.trim.fastq.gz $trimmed${file}_P2.trim.fastq.gz | samtools view -S -b | samtools sort -o $output${file}.sorted.bam`
 
 
-## Differential Expression
+# Differential Expression
 Lastly, the softwares _Htseq_ and _Deseq2_ were used to analyse the reads that were mapped to each feature of the genome by _BWA_. The mapped reads to each feature were counted with _Htseq_. Before running this analysis, the output file from _Prokka_ (.gff) was edited and the whole FASTA sequence was removed from the file.  
 
 _Htseq_ inputs: Reads aligned to genome (BAM) from _BWA_ and Genome annotation from _Prokka_ 
