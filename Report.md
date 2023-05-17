@@ -213,28 +213,33 @@ Output: Differential expression
 All raw RNA reads were not taken from the same culture of Leptospirillum ferriphillum, but from two separated ones. One culture was grown continuously and one was grown on minerals. The differential expression analysis made it possible to compare the two cultures.  
 
 
-Results:
+RESULTS:
 
-out of 2581 with nonzero total read count
+_out of 2581 with nonzero total read count ,adjusted p-value < 0.1_
 
-adjusted p-value < 0.1
+|  | |
+|---|---|
+| LFC > 0 (up) | 748, 29% |
+| LFC < 0 (down) | 751, 29% |
 
-LFC > 0 (up)       : 748, 29%
+So, there are 748 and 751 up- and downregulated genes respectively. 
 
-LFC < 0 (down)     : 751, 29%
-
-outliers [1]       : 0, 0%
-
-low counts [2]     : 0, 0%
-
-(mean count < 0)
 
 
 ![_MA](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/a4b98ec1-f741-4b35-81fe-9a9dc888111f)
 
+
+
 ![MA_LFC](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/b0747833-9e68-408d-b7ea-ed7a549593e8)
+
+
+
 ![_PCA](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/1ff961d0-39f9-4065-bd38-7e11035d16a0)
-![Rplot](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/2a2da45c-6e3a-40fe-a6af-cc0de95873f1)
+
+
+Heatmap:
+
+![Rplot01](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/edb50395-81cc-4db4-9981-286135cb6531)
 
 
 
