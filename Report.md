@@ -196,9 +196,7 @@ Command:
 ## Differential Expression
 Lastly, the softwares _Htseq_ and _Deseq2_ were used.
 
-_Htseq_ inputs:
-
-Reads aligned to genome (BAM) from _BWA_ and Genome annotation from _Prokka_ 
+_Htseq_ inputs: Reads aligned to genome (BAM) from _BWA_ and Genome annotation from _Prokka_ 
 
 Output: Read counts
 
@@ -211,3 +209,4 @@ ADD:
 plotMA and a PCA plot
 Make a heatmap of 20 genes belonging to the functional categories that are discussed in the paper (you need to know the functional categories to which the genes belong and, if possible, the name of the gene).
 Tell me how many genes are upregulated and downregulated (in the bioleaching compared to the continuous).
+Hint: after you run deseq() and then results() you can run summary() on your results and get the number and percentage of unregulated and down regulated genes. 
