@@ -228,4 +228,8 @@ outliers [1]       : 0, 0%
 low counts [2]     : 0, 0%
 
 (mean count < 0)
+![_MA](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/a4b98ec1-f741-4b35-81fe-9a9dc888111f)
+![MA_LFC](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/b0747833-9e68-408d-b7ea-ed7a549593e8)
+![plot_counts](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/04fe9de6-9639-4456-9146-c1dd825a1fe4)
+
 
