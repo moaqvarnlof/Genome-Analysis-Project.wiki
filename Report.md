@@ -76,7 +76,8 @@ Input: Raw DNA alignment from _Canu_
 
 Output: Annotated genome
 
-Command: `prokka --outdir $output_directory --force $assembled_genome`
+Command: 
+`prokka --outdir $OUTPUT_DIRECTORY --force --addgenes --genus Leptospirillum --species ferriphilum --gram neg --usegenus --prefix Leptospirillum $DNA_ALIGNMENT`
 
 The results from _Prokka_ were:
 | Prokka results | |
@@ -85,6 +86,7 @@ The results from _Prokka_ were:
 | bases | 2617214 |
 | CDS | 2633 |
 | CRISPR | 1 |
+|gene|2688|
 | rRNA | 6 |
 | tRNA | 48 |
 | tmRNA | 1 |
@@ -131,8 +133,49 @@ This produced plots of quality statistics.
 
 Command: `fastqc -t 2 $RNA_reads -o $output`
 
-The results from FastQC can be seen in the following images.
+Here are 2 of the plots created from one of the raw RNA reads before trimming:
 
+
+|Measure|Value|
+|-----|-----|
+|Filename|ERR2036629_1.fastq.gz|
+|File type|Conventional base calls|
+|Encoding|Sanger / Illumina 1.9|
+|Total Sequences|24278349|
+|Sequences flagged as poor quality|0|
+|Sequence length|126|
+|%GC|56|
+
+
+
+![image](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/c51242c0-6979-41c8-ad89-384589d93093)
+
+_ERR2036629 before trimming_
+
+![image](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/da1d97af-8025-4a9b-9110-b5a396612c53)
+
+_ERR2036629 before trimming_
+
+Here are the same kind of the plots created from the same RNA read but after trimming:
+
+|Measure|Value|
+|-----|-----|
+|Filename|ERR2036629_P1.trim.fastq.gz|
+|File type|Conventional base calls|
+|Encoding|Sanger / Illumina 1.9|
+|Total Sequences| 21793091 |
+|Sequences flagged as poor quality|0|
+|Sequence length|40-126|
+|%GC|56|
+
+
+![image](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/b261413f-e59c-48ec-9bec-3be58b133840)
+
+_ERR2036629 after trimming_
+
+![image](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/ee8ff167-7694-4bc4-b87a-77b89de8cbfb)
+
+_ERR2036629 after trimming_
 
 
 ## Aligner
