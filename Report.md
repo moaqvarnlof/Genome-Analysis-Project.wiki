@@ -213,12 +213,19 @@ Output: Differential expression
 All raw RNA reads were not taken from the same culture of Leptospirillum ferriphillum, but from two separated ones. One culture was grown continuously and one was grown on minerals. The differential expression analysis made it possible to compare the two cultures.  
 
 
+Results:
 
+out of 2581 with nonzero total read count
 
+adjusted p-value < 0.1
 
-ADD:
+LFC > 0 (up)       : 748, 29%
 
-plotMA and a PCA plot
-Make a heatmap of 20 genes belonging to the functional categories that are discussed in the paper (you need to know the functional categories to which the genes belong and, if possible, the name of the gene).
-Tell me how many genes are upregulated and downregulated (in the bioleaching compared to the continuous).
-Hint: after you run deseq() and then results() you can run summary() on your results and get the number and percentage of unregulated and down regulated genes. 
+LFC < 0 (down)     : 751, 29%
+
+outliers [1]       : 0, 0%
+
+low counts [2]     : 0, 0%
+
+(mean count < 0)
+
