@@ -224,22 +224,54 @@ _out of 2581 with nonzero total read count ,adjusted p-value < 0.1_
 
 So, there are 748 and 751 up- and downregulated genes respectively. 
 
-
+MA plot:
 
 ![_MA](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/a4b98ec1-f741-4b35-81fe-9a9dc888111f)
 
-
+MA_LFC plot:
 
 ![MA_LFC](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/b0747833-9e68-408d-b7ea-ed7a549593e8)
 
-
+PCA plot:
 
 ![_PCA](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/1ff961d0-39f9-4065-bd38-7e11035d16a0)
 
-
-Heatmap:
+Heat map:
 
 ![Rplot01](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/edb50395-81cc-4db4-9981-286135cb6531)
 
+The genes in the heat map:
 
+|Gene ID| |
+|---|---|
+|IAFKMHCL_00339|hypothetical protein|
+|IAFKMHCL_01239|Sulfite reductase [ferredoxin]|
+|IAFKMHCL_01325|Cbb3-type cytochrome c oxidase subunit CcoN1|
+|IAFKMHCL_01753|hypothetical protein|
+|IAFKMHCL_01754|hypothetical protein|
+|IAFKMHCL_01755|hypothetical protein|
+|IAFKMHCL_01757|hypothetical protein|
+|IAFKMHCL_01794|hypothetical protein|
+|IAFKMHCL_1795|Cation efflux system protein CusB|
+|IAFKMHCL_1796|Cation efflux system protein CusA|
+|IAFKMHCL_1797|Cation efflux system protein CusA|
+|IAFKMHCL_01800|hypothetical protein|
+|IAFKMHCL_01801|hypothetical protein|
+|IAFKMHCL_1991|hypothetical protein|
+|IAFKMHCL_02160|Glutamine--fructose-6-phosphate aminotransferase [isomerizing]|
+|IAFKMHCL_02184|hypothetical protein|
+|IAFKMHCL_02199|hypothetical protein|
+|IAFKMHCL_02200|hypothetical protein|
+|IAFKMHCL_02201|Regulatory protein AtoC|
+|IAFKMHCL_02216|hypothetical protein|
+|IAFKMHCL_02311 | Adenylylsulfate reductase subunit beta|
+|IAFKMHCL_02312 |Adenylylsulfate reductase subunit alpha|
+|IAFKMHCL_02533 |Flagellum site-determining protein YlxH|
+|IAFKMHCL_02534 |Flagellar biosynthesis protein FlhF|
+|IAFKMHCL_02536 |Flagellar biosynthesis protein FlhA|
+|IAFKMHCL_02537| Flagellar biosynthetic protein FlhB|
+|IAFKMHCL_02540|hypothetical protein|
+|IAFKMHCL_02541|hypothetical protein|
+|IAFKMHCL_02543|hypothetical protein|
+|IAFKMHCL_02554|hypothetical protein|
 
