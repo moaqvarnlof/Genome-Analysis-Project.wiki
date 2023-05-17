@@ -229,10 +229,12 @@ low counts [2]     : 0, 0%
 
 (mean count < 0)
 
-MA
+
 ![_MA](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/a4b98ec1-f741-4b35-81fe-9a9dc888111f)
-MA_LCF
+
 ![MA_LFC](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/b0747833-9e68-408d-b7ea-ed7a549593e8)
-![plot_counts](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/04fe9de6-9639-4456-9146-c1dd825a1fe4)
+![_PCA](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/1ff961d0-39f9-4065-bd38-7e11035d16a0)
+![Rplot](https://github.com/moaqvarnlof/Genome-Analysis-Project/assets/92517438/2a2da45c-6e3a-40fe-a6af-cc0de95873f1)
+
 
 
